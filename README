@@ -1,0 +1,13 @@
+In order to execute our code you have to follow these instructions: 
+1. Execute the file read_Data2025 with index=1
+2. Execute inital_condtions
+3. Execute kinematics
+4. Execute inverse_dynamics
+5. For plotting purposes, you have to execute only the file name Testplots_Walking_Left_Right
+6. Go to read_Data2025 and change the variable index=2
+7. Execute read_Data2025
+8. Execute inital_condtions
+9. Execute kinematics
+10. Execute inverse_dynamics
+11. Execute Testplots_jogging
+12. Execute Tesplots_jogging_vs_walking
